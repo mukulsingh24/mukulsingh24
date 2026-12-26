@@ -39,7 +39,7 @@ Answer a mock interview question by voice or text. Gemini evaluates your answer 
 
 - **[FitFlow Web](https://fitflow9.vercel.app/dashboard)** lets me estimate nutrients from a meal photo and track water intake from my laptop. [Source code](https://github.com/mukulsingh24/FitFlow-Web)
 - **Inventory Manager** helps a manufacturing team trace deliveries, dispatches and stock corrections. The code is private, but you can [see the walkthrough](https://mukulsingh.netlify.app/#projects).
-- **[My portfolio](https://mukulsingh.netlify.app/)** is where I experiment with React and CSS. Tap the headphones next to my photo to hear the beat. [Source code](https://github.com/mukulsingh24/Portfolio)
+- **[My portfolio](https://mukulsingh.netlify.app/)** is where I experiment with React and CSS. Tap the headphones next to my photo to hear the beat.
 
 ## Tools I use
 
