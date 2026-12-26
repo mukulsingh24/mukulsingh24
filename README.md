@@ -1,184 +1,69 @@
-<h1 align="center">Hi 👋 I'm Mukul Singh</h1>
-<h3 align="center">Full Stack Developer • Flutter Developer • AI Enthusiast</h3>
+<h1 align="center">Hey, I’m Mukul Singh 👋</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mukulsingh24&label=Profile%20Views&color=blueviolet&style=for-the-badge"/>
+  <strong>Full-stack web and mobile developer</strong> · Uttar Pradesh, India
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mukulsingh9">
-    <img src="https://img.shields.io/badge/LinkedIn-Mukul%20Singh-blue?style=for-the-badge&logo=linkedin"/>
+  <a href="https://mukulsingh.netlify.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://mukulsingh.netlify.app/Mukul_Resume.pdf">Resume (PDF)</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mukulsingh9">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:rmks1004@gmail.com">Email me</a>
+</p>
+
+I built **FitFlow** because I kept forgetting what I lifted last week. I built **Apna Interview** to practice the one part of an interview I couldn’t rehearse on my own — the follow-up question.
+
+I’m studying AI and machine learning at Galgotias College of Engineering and Technology. Lately, I’ve been exploring how much an app can do on the phone itself, starting with a workout coach that understands requests on-device.
+
+## What I’m building
+
+<p align="center">
+  <a href="https://github.com/mukulsingh24/FitFlow-Fitness-App"><img src="images/fitflow.png" width="48%" alt="FitFlow daily goals and workout planner on Android"></a>
+  &nbsp;
+  <a href="https://apnainterview9.vercel.app/"><img src="images/apna.png" width="48%" alt="Apna Interview voice practice with a sample technical question"></a>
+</p>
+
+### [FitFlow](https://github.com/mukulsingh24/FitFlow-Fitness-App) · Flutter, Dart, FastAPI, PostgreSQL
+
+Tell Flow Coach “Train shoulders and legs today” and you’ll get a plan you can edit between sets. A MiniLM model runs on your phone to interpret the request. The app also tracks meals, personal records and training volume.
+
+[Explore the V2 code](https://github.com/mukulsingh24/FitFlow-Fitness-App) · [Download the V1 Android build](https://drive.google.com/drive/folders/19Jai9PS5a2k2IpXUQW5QJllu_g9x4fK3?usp=sharing)
+
+### [Apna Interview](https://apnainterview9.vercel.app/) · Next.js, TypeScript, Express, Gemini
+
+Answer a mock interview question by voice or text. Gemini evaluates your answer and asks a follow-up based on what you said. I wrote separate scoring rules for resume checks and job matching so the same inputs get consistent scores.
+
+[Try a mock interview](https://apnainterview9.vercel.app/) · [Explore the code](https://github.com/mukulsingh24/Apna-Interview)
+
+### Also on my desk
+
+- **[FitFlow Web](https://fitflow9.vercel.app/dashboard)** lets me estimate nutrients from a meal photo and track water intake from my laptop. [Source code](https://github.com/mukulsingh24/FitFlow-Web)
+- **Inventory Manager** helps a manufacturing team trace deliveries, dispatches and stock corrections. The code is private, but you can [see the walkthrough](https://mukulsingh.netlify.app/#projects).
+- **[My portfolio](https://mukulsingh.netlify.app/)** is where I experiment with React and CSS. Tap the headphones next to my photo to hear the beat. [Source code](https://github.com/mukulsingh24/Portfolio)
+
+## Tools I use
+
+| Area | Tools |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Dart, Python, Java |
+| Web and mobile | React, Next.js, Tailwind CSS, Flutter |
+| APIs and data | Node.js, Express, FastAPI, PostgreSQL, Prisma, Firebase |
+| Development and deployment | Git, Postman, Render, Vercel, Netlify |
+
+## Beyond my own projects
+
+I contributed to the **NotesVault** dashboard, worked as a web development intern at **Syntecxhub** and participated in **GirlScript Summer of Code**. I’ve also solved **400+ data structures and algorithms problems** across [LeetCode](https://leetcode.com/u/mukulsingh24/) and [GeeksforGeeks](https://www.geeksforgeeks.org/profile/mukulsingh_9).
+
+## My other workout log
+
+<p align="center">
+  <a href="https://mukulsingh.netlify.app/#github">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=mukulsingh24&amp;theme=tokyonight&amp;hide_border=true" alt="Mukul Singh’s GitHub contributions and current and longest streaks">
   </a>
-
-  <a href="https://mukulsingh.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=vercel"/>
-  </a>
-
-  <a href="mailto:rmks1004@gmail.com">
-    <img src="https://img.shields.io/badge/Email-rmks1004%40gmail.com-red?style=for-the-badge&logo=gmail"/>
-  </a>
+  <br>
+  <a href="https://mukulsingh.netlify.app/#github">Explore my contribution calendar</a>
 </p>
-
----
-
-# 🚀 About Me
-
-🎓 B.Tech in Artificial Intelligence & Machine Learning
-
-💻 Passionate about building scalable **Full Stack Web & Mobile Applications** with modern technologies.
-
-🤖 Interested in AI-powered applications, backend systems, mobile development, and cloud deployment.
-
-🌱 Currently learning advanced backend architecture, Flutter, FastAPI, and system design.
-
----
-
-# 🔥 Featured Projects
-
-## 🧠 Apna Interview — AI Resume Analyzer & Interview Preparation Platform
-
-An AI-powered career preparation platform that helps users optimize resumes, evaluate ATS compatibility, identify missing skills, and prepare for technical interviews.
-
-### Features
-
-- AI Resume Analysis
-- ATS Compatibility Score
-- Resume Improvement Suggestions
-- Skill Gap Detection
-- Job Description Matching
-- AI Interview Question Generation
-- AI Interview Feedback
-- Personalized Dashboard
-- Firebase Authentication
-- PostgreSQL Database
-
-### Tech Stack
-
-Next.js • TypeScript • Tailwind CSS • Node.js • Express.js • PostgreSQL • Prisma ORM • Firebase • Gemini API
-
-🔗 **Live:** https://apnainterview9.vercel.app/
-
-💻 **Repository:** https://github.com/mukulsingh24/Apna-Interview
-
----
-
-## 💪 FitFlow — AI Fitness Tracking Platform
-
-A modern Flutter-based fitness application designed to help users monitor workouts, health metrics, and overall fitness progress.
-
-### Features
-
-- Secure Firebase Authentication
-- Workout & Exercise Management
-- Sets, Reps & Weight Tracking
-- Workout History
-- Workout Streak
-- BMI Calculator
-- Calorie Calculator
-- Water Intake Tracker
-- Weight Tracking
-- Notification System
-- User Profile
-- Responsive Material 3 UI
-
-### Tech Stack
-
-Flutter • Dart • FastAPI • PostgreSQL • Supabase • Firebase Authentication • Render
-
-🔗 **Live** https://drive.google.com/file/d/1DCF7-4iMK378SUr2_GcJy-0YoyXOlqYX/view?usp=sharing
-
-💻 **Repository:** https://github.com/mukulsingh24/FitFlow-Fitness-App
-
----
-
-# 🛠 Tech Stack
-
-## Languages
-
-![Java](https://img.shields.io/badge/Java-black?style=for-the-badge&logo=openjdk)
-![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-black?style=for-the-badge&logo=typescript)
-![Dart](https://img.shields.io/badge/Dart-black?style=for-the-badge&logo=dart)
-
----
-
-## Frontend & Mobile
-
-![Flutter](https://img.shields.io/badge/Flutter-black?style=for-the-badge&logo=flutter)
-![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-black?style=for-the-badge&logo=tailwindcss)
-![Material3](https://img.shields.io/badge/Material%203-black?style=for-the-badge&logo=materialdesign)
-
----
-
-## Backend
-
-![FastAPI](https://img.shields.io/badge/FastAPI-black?style=for-the-badge&logo=fastapi)
-![Node.js](https://img.shields.io/badge/Node.js-black?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)
-![Firebase](https://img.shields.io/badge/Firebase-black?style=for-the-badge&logo=firebase)
-
----
-
-## Database
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-black?style=for-the-badge&logo=postgresql)
-![MongoDB](https://img.shields.io/badge/MongoDB-black?style=for-the-badge&logo=mongodb)
-![Supabase](https://img.shields.io/badge/Supabase-black?style=for-the-badge&logo=supabase)
-![Prisma](https://img.shields.io/badge/Prisma-black?style=for-the-badge&logo=prisma)
-
----
-
-## Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
-![Postman](https://img.shields.io/badge/Postman-black?style=for-the-badge&logo=postman)
-![Render](https://img.shields.io/badge/Render-black?style=for-the-badge&logo=render)
-![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel)
-![Netlify](https://img.shields.io/badge/Netlify-black?style=for-the-badge&logo=netlify)
-
----
-
-# 🏆 Achievements
-
-- 🏅 Solved **350+ DSA problems** on LeetCode
-- 🌍 Contributor at **GirlScript Summer of Code (GSSoC)**
-- 🚀 Built and deployed multiple full-stack web and mobile applications
-- 📱 Experienced with Flutter, FastAPI, Firebase, PostgreSQL & AI integrations
-
----
-
-# 📊 GitHub Stats
 
 <p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mukulsingh24&show_icons=true&theme=radical"/>
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=mukulsingh24&theme=radical"/>
+  <img src="https://komarev.com/ghpvc/?username=mukulsingh24&amp;label=Profile%20views&amp;color=2656dc&amp;style=flat" alt="GitHub profile views">
 </p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mukulsingh24&theme=react-dark"/>
-</p>
-
----
-
-# 🎯 Current Focus
-
-- 🚀 Building AI-powered products
-- 📱 Cross-platform mobile development with Flutter
-- ⚡ Scalable backend development using FastAPI
-- ☁️ Cloud deployment & DevOps
-- 🧠 System Design & DSA
-
----
-
-<h3 align="center">
-⭐ Building impactful products with AI, Web & Mobile Technologies
-</h3>
